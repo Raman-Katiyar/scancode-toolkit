@@ -1,0 +1,21 @@
+source https://api.nuget.org/v3/index.json
+
+storage: none
+
+framework: net8.0, netstandard2.0
+
+nuget Newtonsoft.Json >= 10.0.3 redirects: force
+nuget Argu >= 6.2.3
+nuget FSharp.Core == 6.0.7
+nuget FsToolkit.ErrorHandling >= 5.2.0 framework: net8.0
+nuget Mono.Cecil ~> 0.11.1
+nuget xunit prerelease
+github forki/FsUnit FsUnit.fs
+http http://www.fssnip.net/1n decrypt.fs
+
+group Build
+
+  source https://api.nuget.org/v3/index.json
+
+  nuget Fake.Core.Target
+  nuget Fake.IO.FileSystem ~> 6.2

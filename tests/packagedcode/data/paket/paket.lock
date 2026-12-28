@@ -1,0 +1,20 @@
+STORAGE: NONE
+CONTENT: NONE
+RESTRICTION: || (== net8.0) (== netstandard2.0)
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    Argu (6.2.5)
+      FSharp.Core (>= 6.0) - restriction: || (== net8.0) (== netstandard2.0)
+    FSharp.Core (6.0.7)
+    Newtonsoft.Json (13.0.3) - redirects: force
+GITHUB
+  remote: forki/FsUnit
+    FsUnit.fs (9f2c1ab4e5d60718293a4b5c6d7e8f90a1b2c3d4)
+GROUP Build
+RESTRICTION: == net8.0
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    Fake.Core.Target (6.2)
+      Fake.Core.Context (>= 6.2)
+      FSharp.Core (>= 8.0.400)
+    Fake.IO.FileSystem (6.2)

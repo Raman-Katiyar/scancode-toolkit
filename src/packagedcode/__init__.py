@@ -32,6 +32,7 @@ from packagedcode import misc
 from packagedcode import npm
 from packagedcode import nuget
 from packagedcode import opam
+from packagedcode import paket
 from packagedcode import phpcomposer
 from packagedcode import pubspec
 from packagedcode import pypi
@@ -161,6 +162,9 @@ APPLICATION_PACKAGE_DATAFILE_HANDLERS = [
     nuget.NugetPackagesLockHandler,
 
     opam.OpamFileHandler,
+
+    paket.PaketDependenciesHandler,
+    paket.PaketLockHandler,
 
     phpcomposer.PhpComposerJsonHandler,
     phpcomposer.PhpComposerLockHandler,

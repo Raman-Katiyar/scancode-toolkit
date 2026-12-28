@@ -714,6 +714,20 @@ parsers in scancode-toolkit during documentation builds.
      - ``nuget_packages_lock``
      - None
      - https://learn.microsoft.com/en-us/nuget/reference/cli-reference/cli-ref-restore
+   * - Paket paket.dependencies file
+     - ``*/paket.dependencies``
+     - ``nuget``
+     - ``linux``, ``win``, ``mac``
+     - ``paket_dependencies``
+     - F#
+     - https://fsprojects.github.io/Paket/dependencies-file.html
+   * - Paket paket.lock lockfile
+     - ``*/paket.lock``
+     - ``nuget``
+     - ``linux``, ``win``, ``mac``
+     - ``paket_lock``
+     - F#
+     - https://fsprojects.github.io/Paket/lock-file.html
    * - Ocaml Opam file
      - ``*opam``
      - ``opam``

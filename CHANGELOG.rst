@@ -4,6 +4,11 @@ Changelog
 Next release
 --------------
 
+- Add support for Paket ``paket.dependencies`` and ``paket.lock`` files,
+  reporting NuGet, GitHub, Git and HTTP dependencies with their version
+  requirements, groups, sources and resolved versions.
+  https://github.com/aboutcode-org/scancode-toolkit/issues/4825
+
 v33.0.0 - 2026-10-30
 ------------------------
 

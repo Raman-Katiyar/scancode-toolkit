@@ -671,6 +671,20 @@ Package type:  nuget
   description:       NuGet packages.lock.json file
   path_patterns:    '*packages.lock.json'
 --------------------------------------------
+Package type:  nuget
+  datasource_id:     paket_dependencies
+  documentation URL: https://fsprojects.github.io/Paket/dependencies-file.html
+  primary language:  F#
+  description:       Paket paket.dependencies file
+  path_patterns:    '*/paket.dependencies'
+--------------------------------------------
+Package type:  nuget
+  datasource_id:     paket_lock
+  documentation URL: https://fsprojects.github.io/Paket/lock-file.html
+  primary language:  F#
+  description:       Paket paket.lock lockfile
+  path_patterns:    '*/paket.lock'
+--------------------------------------------
 Package type:  opam
   datasource_id:     opam_file
   documentation URL: https://opam.ocaml.org/doc/Manual.html#Common-file-format
